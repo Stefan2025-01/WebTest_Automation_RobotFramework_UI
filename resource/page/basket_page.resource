@@ -13,7 +13,7 @@ Fill Up Name, Surname And ZIP During Order In Basket
 Click For Continue in Purchase
     [Documentation]    Click to button for purchase continue.
     Click     ${continue_button} 
-    Click     ${finish_button}
+    Click     ${finish_button} 
 
 Verify For Finish Order
     ${text_for_verify}    Get Text     ${text_end_order} 

@@ -39,4 +39,4 @@ Verify Login to Products Page
     Get Url     contains     inventory.html
     Get Text    .title    ==     Products
     Wait For Elements State     ${menu_button}    state=visible    timeout=${TIMEOUT}
-    Verify Presence On Page     ${menu_button}    context_name=When wants login as user  
+    Verify Presence On Page     ${menu_button}    context_name=When wants login as user   

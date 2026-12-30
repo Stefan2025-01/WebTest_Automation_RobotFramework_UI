@@ -1,3 +1,3 @@
 *** Variables ***
 ${TIMEOUT}             10s
-${URL}                 https://www.saucedemo.com/ 
+${URL}                 https://www.saucedemo.com/  
