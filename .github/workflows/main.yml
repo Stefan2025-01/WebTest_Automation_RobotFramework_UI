@@ -1,0 +1,21 @@
+name: Robot Framework UI Tests
+Copy path
+on:
+Copy path
+push:
+Copy path
+branches:1 položka
+Copy path
+pull_request:
+Copy path
+branches:1 položka
+Copy path
+workflow_dispatch: null
+Copy path
+jobs:
+Copy path
+run-tests:
+Copy path
+runs-on: ubuntu-latest
+Copy path
+steps:6 položiek
