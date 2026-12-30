@@ -1,0 +1,13 @@
+# Robot Framework výstupy
+results/
+.robot-test-output/
+output.xml
+log.html
+report.html
+browser/
+playwright-log*.txt
+
+# Python a lokálne prostredie
+.venv/
+__pycache__/
+*.pyc

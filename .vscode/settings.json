@@ -1,0 +1,7 @@
+{
+"python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+"robotcode.python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+"robotcode.languageServer.python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+"rfw-plugin.pythonPath": "c:\\Robotframework_webtest\\.venv\\Scripts\\python.exe",
+"robotcode.disableExtension": true
+}
