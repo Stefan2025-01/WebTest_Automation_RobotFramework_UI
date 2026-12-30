@@ -7,7 +7,8 @@ Insert Items To Shopping Basket
     Click     ${first_item_web}  
     Click     ${second_item_web}  
     Click     ${third_item_web}  
-    Click     ${fourth_item_web}  
+    Click     ${fourth_item_web} 
+    Click     ${fifth_item_web}  
     Click     ${sixth_item_web}  
 
 Go to Basket For Finish Order 
