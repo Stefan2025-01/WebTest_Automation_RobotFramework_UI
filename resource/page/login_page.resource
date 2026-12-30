@@ -2,10 +2,10 @@
 *** Keywords ***
 Open Browser Set Window Verify Texts
     [Documentation]    Open Browser Window And Set Size And Verify Texts
-    [Arguments]    ${URL_page}     ${browser}     ${width}     ${height}  
-    Open Browser   ${URL_page}               ${browser}     pause_on_failure=No   
-    #New Browser      ${browser}      headless=False          
-    #New Page      ${URL_page}              
+    [Arguments]    ${URL_page}     ${browser}     ${width}     ${height}     
+    New Browser     ${browser}      headless=${False}
+    New Context     viewport={"width": ${width}, "height": ${height}}        
+    New Page        ${URL_page}              
     Set Viewport Size     ${width}     ${height}    
     Wait For Elements State     text=Swag Labs   visible 
     Wait For Elements State     text=Accepted usernames are:    visible
