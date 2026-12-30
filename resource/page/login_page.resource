@@ -5,8 +5,7 @@ Open Browser Set Window Verify Texts
     [Arguments]    ${URL_page}     ${browser}     ${width}     ${height}     
     New Browser     ${browser}      headless=${False}
     New Context     viewport={"width": ${width}, "height": ${height}}        
-    New Page        ${URL_page}              
-    Set Viewport Size     ${width}     ${height}    
+    New Page        ${URL_page}                
     Wait For Elements State     text=Swag Labs   visible 
     Wait For Elements State     text=Accepted usernames are:    visible
     Wait For Elements State     text=Password for all users:    visible
@@ -20,12 +19,12 @@ Login As User
     Click On Login Button 
 
 Fill Up Email    
-    [Documentation]    Fill Up Email As ${log_name_access}
+    [Documentation]   Fills in the username/email field with the given value. 
     [Arguments]     ${log_name_access}      
     Fill Up Text Field     ${login_name}     ${log_name_access}    context_name=When I will fill up email from ${log_name_access}
 
 Fill Up Password
-    [Documentation]    Fill Up Email As ${log_password_access}   
+    [Documentation]    Fills in the password field with the given value.   
     [Arguments]     ${log_password_access}         
     Fill Up Text Field     ${password}         ${log_password_access}     context_name=When I will fill up password from ${log_password_access}
 
