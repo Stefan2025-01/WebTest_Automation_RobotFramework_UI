@@ -6,6 +6,7 @@ log.html
 report.html
 browser/
 playwright-log*.txt
+robot.toml
 
 # Python a lokálne prostredie
 .venv/

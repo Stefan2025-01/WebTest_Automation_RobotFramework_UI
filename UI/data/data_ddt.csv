@@ -1,0 +1,9 @@
+*** Test Cases ***,${username},${password},[Tags],$[Documentation],${expected}
+Valid Login,standard_user,secret_sauce,positive,Successfully logged in with valid credentials (Standard user),success
+Locked user,locked_out_user,secret_sauce,negative,Failed to log in with locked out user credentials, failure
+Problem user,problem_user,secret_sauce,negative,Failed to log in with problem user credentials,success
+Error user,error_user,secret_sauce,negative,Failed to log in with performance glitch user credentials,success
+Performance user,performance_glitch_user,secret_sauce,positive,Successfully logged-slow performance,success
+Bad user,invalid_user,654321,positive, User does not exist,failure
+Bad password,standard_user,5246789,positive,User applied incorrect password,failure
+Without credentials,,,positive,User did not provide any credentials,failure
